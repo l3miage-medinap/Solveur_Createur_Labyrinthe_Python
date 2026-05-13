@@ -1,0 +1,7 @@
+Liste des labyrinthes actuellement disponibles :
+laby0.laby (petit format)
+laby1.laby (grand format)
+laby2.laby
+laby3.laby
+test_laby.laby
+laby8.laby.laby
